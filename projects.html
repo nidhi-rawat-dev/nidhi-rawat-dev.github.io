@@ -23,73 +23,89 @@
   </nav>
 </header>
 
-<main id="main" class="sub">
-  <small>Projects / Demonstrations</small>
+<main id="main" class="sub work-page">
   <h1>Work samples</h1>
-  <p>Self-directed sample tools and checklists built around account coordination, commercial documentation and IT service operations.</p>
+  <p>Application proofs of concept and practical resources for account coordination, quotations and IT service operations.</p>
 
-  <article id="toolkit">
-    <span class="tag">Account Operations</span>
-    <h2>Account Management Toolkit</h2>
-    <p>Use one row for each request. Record the last customer conversation, assign an owner and set a follow-up date. In the weekly review, start with overdue actions and renewals due soon.</p>
-    <div class="skills">
-      <span>Account tracking</span>
-      <span>Workflow design</span>
-      <span>Documentation</span>
+  <section class="poc-download" id="application-pocs" aria-labelledby="poc-title">
+    <div>
+      <h2 id="poc-title">Application proofs of concept</h2>
+      <p>Packaged application samples for authorized reviewers.</p>
     </div>
-    <div class="project-actions">
-      <a class="btn" href="assets/account-tracker.csv" download>Download account tracker (CSV)</a>
+    <div class="poc-action">
+      <button class="btn" type="button" disabled aria-describedby="poc-status">Download ZIP</button>
+      <p id="poc-status">Download unavailable</p>
     </div>
-  </article>
+  </section>
 
-  <article id="quotation">
-    <span class="tag">Commercial Documentation</span>
-    <h2>IT Quotation Checklist</h2>
-    <p>A practical checklist covering scope, quantities, taxes, validity, delivery assumptions and support terms — so every quotation is complete and easy to review.</p>
-    <div class="skills">
-      <span>Quotations</span>
-      <span>Commercial docs</span>
-      <span>Quality checks</span>
-    </div>
-    <details class="work-checklist">
-      <summary>Use the quotation checklist</summary>
-      <fieldset>
-        <legend>Before sending a quotation</legend>
-        <label><input type="checkbox"> Confirm specifications, scope and quantities.</label>
-        <label><input type="checkbox"> Check unit prices, discounts, taxes and totals.</label>
-        <label><input type="checkbox"> State delivery assumptions and quotation validity.</label>
-        <label><input type="checkbox"> Confirm support terms, exclusions and open questions.</label>
-      </fieldset>
-    </details>
-    <div class="project-actions">
-      <a class="btn outline" href="insights.html#quotation">Read the quotation note</a>
-    </div>
-  </article>
+  <section class="work-resources" id="workflow-resources" aria-labelledby="resources-title">
+    <h2 id="resources-title">Workflow resources</h2>
+    <div class="resource-grid">
 
-  <article id="amc">
-    <span class="tag">Service Operations</span>
-    <h2>AMC & Warranty Tracker</h2>
-    <p>Record each asset’s coverage dates and support contact. Give every renewal an owner and set a review date ahead of expiry to allow time for approvals.</p>
-    <div class="skills">
-      <span>Service coordination</span>
-      <span>Tracking</span>
-      <span>Renewals</span>
-    </div>
-    <div class="project-actions">
-      <a class="btn" href="assets/service-tracker.csv" download>Download service tracker (CSV)</a>
-    </div>
-  </article>
+      <article id="toolkit">
+        <span class="tag">Account Operations</span>
+        <h3>Account Management Toolkit</h3>
+        <p>Use one row for each request. Record the last customer conversation, assign an owner and set a follow-up date. In the weekly review, start with overdue actions and renewals due soon.</p>
+        <div class="skills">
+          <span>Account tracking</span>
+          <span>Workflow design</span>
+          <span>Documentation</span>
+        </div>
+        <div class="project-actions">
+          <a class="btn" href="assets/account-tracker.csv" download>Download account tracker (CSV)</a>
+        </div>
+      </article>
 
-  <article id="procurement">
-    <span class="tag">Procurement Learning</span>
-    <h2>Public Procurement Notes</h2>
-    <p>Build a submission checklist from the tender. Record the eligibility criteria, the documents needed to show technical compliance and the bid validity period. Review amendments before submitting.</p>
-    <div class="skills">
-      <span>Research</span>
-      <span>Procurement</span>
-      <span>Communication</span>
+      <article id="quotation">
+        <span class="tag">Commercial Documentation</span>
+        <h3>IT Quotation Checklist</h3>
+        <p>A practical checklist covering scope, quantities, taxes, validity, delivery assumptions and support terms — so every quotation is complete and easy to review.</p>
+        <div class="skills">
+          <span>Quotations</span>
+          <span>Commercial docs</span>
+          <span>Quality checks</span>
+        </div>
+        <details class="work-checklist">
+          <summary>Use the quotation checklist</summary>
+          <fieldset>
+            <legend>Before sending a quotation</legend>
+            <label><input type="checkbox"> Confirm specifications, scope and quantities.</label>
+            <label><input type="checkbox"> Check unit prices, discounts, taxes and totals.</label>
+            <label><input type="checkbox"> State delivery assumptions and quotation validity.</label>
+            <label><input type="checkbox"> Confirm support terms, exclusions and open questions.</label>
+          </fieldset>
+        </details>
+        <div class="project-actions">
+          <a class="btn outline" href="insights.html#quotation">Read the quotation note</a>
+        </div>
+      </article>
+
+      <article id="amc">
+        <span class="tag">Service Operations</span>
+        <h3>AMC & Warranty Tracker</h3>
+        <p>Record each asset’s coverage dates and support contact. Give every renewal an owner and set a review date ahead of expiry to allow time for approvals.</p>
+        <div class="skills">
+          <span>Service coordination</span>
+          <span>Tracking</span>
+          <span>Renewals</span>
+        </div>
+        <div class="project-actions">
+          <a class="btn" href="assets/service-tracker.csv" download>Download service tracker (CSV)</a>
+        </div>
+      </article>
+
+      <article id="procurement">
+        <span class="tag">Procurement Learning</span>
+        <h3>Public Procurement Notes</h3>
+        <p>Build a submission checklist from the tender. Record the eligibility criteria, the documents needed to show technical compliance and the bid validity period. Review amendments before submitting.</p>
+        <div class="skills">
+          <span>Research</span>
+          <span>Procurement</span>
+          <span>Communication</span>
+        </div>
+      </article>
     </div>
-  </article>
+  </section>
 
 </main>
 
